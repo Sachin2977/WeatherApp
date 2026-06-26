@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Reports</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="body">
+        <div class="heading">
+            <h1>Weather Application</h1>
+        </div>
+      <div class="card">
+        <div class="search">
+          <input type="text" placeholder="Enter city name" id="cityInput" />
+          <button id="btn"><img src="search.png" /></button>
+        </div>
+        <div class="showPic">
+          <img src="drizzle.png" id="showimg" />
+        </div>
+        <div class="showTemperature">
+            <img src="temperature.png" alt="temp" srcset="" class="tempImg">
+          <span id="temp">48</span>
+          <span>°C</span>
+        </div>
+        <div class="showPlace">
+          <span id="placeName">Dholpur</span>
+        </div>
+
+        <div class="lowerInfo">
+          <div class="information">
+            <div class="humidity">
+              <img src="humidity.png" />
+              <span id="humidity">53</span>
+              <span class="commonClass">%</span>
+            </div>
+            <div class="wind">
+              <img src="wind.png" />
+              <span id="windSpeed">5.66</span>
+              <span class="commonClass">Km\h</span>
+            </div>
+          </div>
+          <div class="footer">
+            <span id="humid1">Humidity</span>
+            <span id="humid2">Wind Speed</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="index.js"></script>
+</html>
